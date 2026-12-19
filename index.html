@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Afterhours — Plan your night in NYC</title>
+  </head>
+  <body>
+    <header>
+      <strong><i>✳</i> afterhours</strong
+      ><span>NEW YORK CITY &nbsp; / &nbsp; NIGHT PLANNER</span>
+      <nav>
+        <button id="save">Save</button
+        ><button class="bright" id="share">Share night ↗</button>
+      </nav>
+    </header>
+    <main>
+      <div class="explore">
+        <section>
+          <div id="map" aria-label="Lower Manhattan street map"></div>
+          <div class="title">
+            <small>01 &nbsp; / &nbsp; LOWER MANHATTAN</small>
+            <h1>Out tonight<span>?</span></h1>
+          </div>
+          <button id="fit">◎ &nbsp; Recenter</button>
+        </section>
+        <article>
+          <div class="row">
+            <h2>Discover</h2>
+            <div id="filters"></div>
+          </div>
+          <div id="places"></div>
+          <small
+            >Fictional venues & hours · NYC street data · Estimates only, not
+            navigation</small
+          >
+        </article>
+      </div>
+      <aside>
+        <div class="row">
+          <h2>Your night</h2>
+          <button id="clear">Clear</button>
+        </div>
+        <label
+          >Start time
+          <select id="start"></select
+        ></label>
+        <div id="plan"></div>
+        <div id="alert" role="status"></div>
+        <footer>
+          <div class="row">
+            <div><small>FINISH</small><b id="end"></b></div>
+            <div><small>WALK</small><b id="walk"></b></div>
+            <div><small>PER PERSON</small><b id="total"></b></div>
+          </div>
+          <button class="bright" id="sort">✧ &nbsp; Optimize order</button>
+          <button id="export">Download itinerary ↓</button>
+        </footer>
+      </aside>
+    </main>
+    <output hidden></output>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

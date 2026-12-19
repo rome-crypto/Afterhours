@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "leaflet": "^1.9.4",
+    "vite": "^7.3.8"
+  },
+  "name": "afterhours",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=./",
+    "start": "node server.js",
+    "test": "node --test",
+    "pages": "npm test && vite build --base=./ --outDir docs && touch docs/.nojekyll"
+  }
+}
