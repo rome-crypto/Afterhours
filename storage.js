@@ -3,9 +3,8 @@ const key = location.pathname + "-v1";
 export function notice(text) {
   const t = document.querySelector("output");
   t.textContent = text;
-  t.hidden = false;
   clearTimeout(t.timer);
-  t.timer = setTimeout(() => (t.hidden = true), 3500);
+  t.timer = setTimeout(() => (t.textContent = ""), 3500);
 }
 export async function restore(fallback) {
   try {

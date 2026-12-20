@@ -4,62 +4,59 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Afterhours — Plan your night in NYC</title>
-    <script type="module" crossorigin src="./assets/index-CpW8jl4B.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D4PHYvwB.css">
+    <script type="module" crossorigin src="./assets/index-BYaGTZPK.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Cyesd2Ip.css">
   </head>
   <body>
     <header>
-      <strong><i>✳</i> afterhours</strong
-      ><span>NEW YORK CITY &nbsp; / &nbsp; NIGHT PLANNER</span>
-      <nav>
-        <button id="save">Save</button
-        ><button class="bright" id="share">Share night ↗</button>
-      </nav>
-    </header>
-    <main>
-      <div class="explore">
-        <section>
-          <div id="map" aria-label="Lower Manhattan street map"></div>
-          <div class="title">
-            <small>01 &nbsp; / &nbsp; LOWER MANHATTAN</small>
-            <h1>Out tonight<span>?</span></h1>
-          </div>
-          <button id="fit">◎ &nbsp; Recenter</button>
-        </section>
-        <article>
-          <div class="row">
-            <h2>Discover</h2>
-            <div id="filters"></div>
-          </div>
-          <div id="places"></div>
-          <small
-            >Fictional venues & hours · NYC street data · Estimates only, not
-            navigation</small
-          >
-        </article>
+      <strong class="wordmark">afterhours</strong>
+      <div class="project-actions" role="group" aria-label="Itinerary actions">
+        <button id="save" type="button">Save</button>
+        <button class="bright" id="share" type="button">Share night</button>
       </div>
-      <aside>
-        <div class="row">
-          <h2>Your night</h2>
-          <button id="clear">Clear</button>
+    </header>
+    <nav class="jump-links" aria-label="Planner sections">
+      <button type="button" data-jump="map-section">Map</button>
+      <button type="button" data-jump="route">Itinerary</button>
+      <button type="button" data-jump="discover">Venues</button>
+    </nav>
+    <main>
+      <section id="map-section" class="map-section" aria-labelledby="map-title" tabindex="-1">
+        <div class="map-heading row">
+          <div><h1 id="map-title">Lower Manhattan</h1><p>Night planner · New York City</p></div>
+          <button id="fit" type="button">Recenter</button>
         </div>
-        <label
-          >Start time
+        <div id="map" role="region" aria-label="Interactive street map"></div>
+        <p class="map-note">Demo venues and hours. Walking estimates are not directions.</p>
+      </section>
+      <section id="route" class="route-sheet" aria-labelledby="route-title" tabindex="-1">
+        <div class="row">
+          <h2 id="route-title">Your itinerary</h2>
+          <button id="clear" type="button">Clear</button>
+        </div>
+        <label class="start-time">Start time
           <select id="start"></select
         ></label>
-        <div id="plan"></div>
         <div id="alert" role="status"></div>
+        <ol id="plan" role="list" aria-label="Stops in route order"></ol>
         <footer>
           <div class="row">
-            <div><small>FINISH</small><b id="end"></b></div>
-            <div><small>WALK</small><b id="walk"></b></div>
-            <div><small>PER PERSON</small><b id="total"></b></div>
+            <div><small>Finish</small><b id="end"></b></div>
+            <div><small>Walk</small><b id="walk"></b></div>
+            <div><small>Per person</small><b id="total"></b></div>
           </div>
-          <button class="bright" id="sort">✧ &nbsp; Optimize order</button>
-          <button id="export">Download itinerary ↓</button>
+          <button class="bright" id="sort" type="button">Optimize order</button>
+          <button id="export" type="button">Download itinerary</button>
         </footer>
-      </aside>
+      </section>
+      <section id="discover" class="discover" aria-labelledby="discover-title" tabindex="-1">
+        <div class="row">
+          <h2 id="discover-title">Discover venues</h2>
+          <div id="filters" role="group" aria-label="Venue category"></div>
+        </div>
+        <div id="places"></div>
+      </section>
     </main>
-    <output hidden></output>
+    <output></output>
   </body>
 </html>
